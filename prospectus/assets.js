@@ -17,8 +17,9 @@ function getBase64Image(relPath) {
 
 const IMGS = {
   logo: getBase64Image('client/src/assets/strovr-logo.png'),
-  docuready_white: getBase64Image('client/src/assets/DocuReady-white.png'),
-  docuready_black: getBase64Image('client/src/assets/DocuReady-black.png'),
+  docuready_white: getBase64Image('prospectus/docuready_white_trimmed.png'),
+  docuready_black: getBase64Image('prospectus/docuready_black_trimmed.png'),
+  docuready_icon: getBase64Image('prospectus/docuready_icon_trimmed.png'),
   landing_hero: getBase64Image('screenshots/01-landing/02-landing-hero.png'),
   landing_full: getBase64Image('screenshots/Selected SS/01-landing-full.png'),
   dashboard_full: getBase64Image('screenshots/Selected SS/01-dashboard-full.png'),

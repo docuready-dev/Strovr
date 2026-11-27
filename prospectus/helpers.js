@@ -1,3 +1,5 @@
+const { IMGS } = require('./assets');
+
 function renderStandardHeader(sectionBadge, chapterNum, logoImg) {
   return `
     <div class="header">
@@ -6,6 +8,7 @@ function renderStandardHeader(sectionBadge, chapterNum, logoImg) {
         <span class="header-sub">Enterprise Revenue Operating System</span>
       </div>
       <div class="header-right">
+        <img src="${IMGS.docuready_black}" class="header-docuready" alt="DocuReady" />
         <span class="header-badge">${sectionBadge}</span>
         <span class="header-chapter">CH. ${chapterNum}</span>
       </div>
@@ -16,7 +19,10 @@ function renderStandardHeader(sectionBadge, chapterNum, logoImg) {
 function renderStandardFooter(pageNum) {
   return `
     <div class="footer">
-      <div class="footer-left">CONFIDENTIAL &amp; PROPRIETARY — DOCUREADY ENTERPRISE 2026</div>
+      <div class="footer-left">
+        <img src="${IMGS.docuready_icon}" class="footer-icon" alt="dr" />
+        <span>CONFIDENTIAL &amp; PROPRIETARY — DOCUREADY ENTERPRISE 2026</span>
+      </div>
       <div class="footer-tag">strovr.space | B2B Acquisition Infrastructure</div>
       <div class="footer-page">Page ${pageNum} of 32</div>
     </div>

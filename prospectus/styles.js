@@ -22,6 +22,7 @@ html, body {
 .header-logo { height: 17px; width: auto; object-fit: contain; }
 .header-sub { font-size: 8px; font-weight: 700; color: #64748b; letter-spacing: 0.8px; text-transform: uppercase; }
 .header-right { display: flex; align-items: center; gap: 8px; }
+.header-docuready { height: 14px; width: auto; object-fit: contain; opacity: 0.95; }
 .header-badge {
   font-size: 7.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;
   background: #f1f5f9; color: #334155; padding: 2.5px 8px; border-radius: 4px; border: 1px solid #cbd5e1;
@@ -33,6 +34,8 @@ html, body {
   border-top: 1px solid #e2e8f0; padding-top: 4px; font-size: 7.5px; color: #64748b;
   font-weight: 500; letter-spacing: 0.3px; flex-shrink: 0; margin-top: auto;
 }
+.footer-left { display: flex; align-items: center; gap: 5px; }
+.footer-icon { height: 9.5px; width: auto; object-fit: contain; display: inline-block; }
 .footer-tag { font-family: monospace; color: #94a3b8; }
 .footer-page { font-weight: 700; color: #0f172a; font-family: monospace; }
 
@@ -141,7 +144,7 @@ html, body {
 }
 .cover-top { display: flex; justify-content: space-between; align-items: center; flex-shrink: 0; }
 .cover-logo { height: 34px; width: auto; object-fit: contain; }
-.cover-crest { height: 26px; width: auto; object-fit: contain; opacity: 0.9; }
+.cover-crest { height: 28px; width: auto; object-fit: contain; }
 
 .cover-split {
   display: grid; grid-template-columns: 1.35fr 1fr; gap: 20px; align-items: center; flex: 1; margin: auto 0;
