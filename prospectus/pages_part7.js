@@ -6,7 +6,7 @@ function getPagesPart7(IMGS) {
   // PAGE 34: MODULE 08 - VIEW 1: TEAM GOVERNANCE & MULTI-SEAT RBAC
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Team Operations', '19', IMGS.logo)}
+    ${renderStandardHeader('Team Administration', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -41,7 +41,7 @@ function getPagesPart7(IMGS) {
   // PAGE 35: MODULE 08 - VIEW 2: REVENUE ANALYTICS & CONSOLIDATED TCO
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Revenue Intelligence', '19', IMGS.logo)}
+    ${renderStandardHeader('Revenue Analytics and TCO', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">

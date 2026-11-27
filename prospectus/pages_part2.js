@@ -6,7 +6,7 @@ function getPagesPart2(IMGS) {
   // PAGE 6: MODULE 01 - VIEW 1: LIVE SPATIAL EXTRACTION CONSOLE
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 01', '05', IMGS.logo)}
+    ${renderStandardHeader('Lead Discovery', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -41,7 +41,7 @@ function getPagesPart2(IMGS) {
   // PAGE 7: MODULE 01 - VIEW 2: TECHNICAL SPECIFICATIONS & VERIFICATION MATRIX
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 01 Architecture', '05', IMGS.logo)}
+    ${renderStandardHeader('Lead Discovery Specifications', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -75,7 +75,7 @@ function getPagesPart2(IMGS) {
   // PAGE 8: MODULE 01 - VIEW 1: SEARCH CONTROLS & ANTI-BOT SAFEGUARDS
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 01 Deep-Dive', '06', IMGS.logo)}
+    ${renderStandardHeader('Search Parameters', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -110,7 +110,7 @@ function getPagesPart2(IMGS) {
   // PAGE 9: MODULE 01 - VIEW 2: SCRAPER CONFIGURATION & ANTI-DETECTION MATRIX
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 01 Architecture', '06', IMGS.logo)}
+    ${renderStandardHeader('Search Specifications', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">

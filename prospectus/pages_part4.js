@@ -6,7 +6,7 @@ function getPagesPart4(IMGS) {
   // PAGE 12: MODULE 03 - VIEW 1: INTERACTIVE MOUSE-RESIZABLE KANBAN PIPELINE
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 03', '08', IMGS.logo)}
+    ${renderStandardHeader('Sales Pipeline CRM', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -41,7 +41,7 @@ function getPagesPart4(IMGS) {
   // PAGE 13: MODULE 03 - VIEW 2: TRANSITION LOGIC, VELOCITY & STATE PERSISTENCE
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 03 Architecture', '08', IMGS.logo)}
+    ${renderStandardHeader('Pipeline Transition Specifications', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -76,7 +76,7 @@ function getPagesPart4(IMGS) {
   // PAGE 14: MODULE 03 - VIEW 1: CRM MULTI-VIEW SPREADSHEETS
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 03 Deep-Dive', '09', IMGS.logo)}
+    ${renderStandardHeader('Opportunities and Contacts', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -111,7 +111,7 @@ function getPagesPart4(IMGS) {
   // PAGE 15: MODULE 03 - VIEW 2: VERIFIED INTERACTIONS AUDIT TRAIL
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 03 Architecture', '09', IMGS.logo)}
+    ${renderStandardHeader('Interactions Audit Trail', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -145,7 +145,7 @@ function getPagesPart4(IMGS) {
   // PAGE 16: MODULE 03 - VIEW 1: FLOWLU 360 ACCOUNT DOSSIER
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 03 Deep-Dive', '10', IMGS.logo)}
+    ${renderStandardHeader('Deal Dossier Workspace', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -180,7 +180,7 @@ function getPagesPart4(IMGS) {
   // PAGE 17: MODULE 03 - VIEW 2: DEAL VALUATION & FORECAST MODELING
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 03 Architecture', '10', IMGS.logo)}
+    ${renderStandardHeader('Deal Valuation and Forecasting', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">

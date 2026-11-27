@@ -21,13 +21,9 @@ html, body {
 .header-left { display: flex; align-items: center; gap: 10px; }
 .header-logo { height: 20px; width: auto; object-fit: contain; }
 .header-sub { font-size: 9px; font-weight: 600; color: #64748b; letter-spacing: 0.5px; text-transform: uppercase; }
-.header-right { display: flex; align-items: center; gap: 10px; }
+.header-right { display: flex; align-items: center; gap: 12px; }
+.header-section-title { font-size: 9px; font-weight: 600; color: #64748b; text-transform: uppercase; letter-spacing: 0.6px; }
 .header-docuready { height: 16px; width: auto; object-fit: contain; opacity: 0.95; }
-.header-badge {
-  font-size: 9px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;
-  background: #f8fafc; color: #475569; padding: 3px 8px; border-radius: 3px; border: 1px solid #e2e8f0;
-}
-.header-chapter { font-size: 10px; font-weight: 700; color: #0f172a; }
 
 .footer {
   display: flex; justify-content: space-between; align-items: center;
@@ -89,38 +85,38 @@ html, body {
 .metric-lbl { font-size: 9px; font-weight: 600; color: #64748b; text-transform: uppercase; letter-spacing: 0.4px; margin-top: 2px; }
 
 /* Clean Editorial Feature Items (No colored borders, no circular pins) */
-.feature-stack { display: flex; flex-direction: column; gap: 7px; }
+.feature-stack { display: flex; flex-direction: column; gap: 9px; }
 .feature-item {
-  background: #ffffff; border: 1px solid #e2e8f0; border-radius: 4px; padding: 8px 12px;
+  background: #ffffff; border: 1px solid #e2e8f0; border-radius: 4px; padding: 9.5px 13px;
 }
 .feature-top { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 2px; }
 .feature-title-wrap { display: flex; align-items: baseline; gap: 6px; }
-.feature-num { font-size: 11px; font-weight: 700; color: #c85a32; }
-.feature-title { font-size: 11.5px; font-weight: 700; color: #0f172a; }
+.feature-num { font-size: 11.5px; font-weight: 700; color: #c85a32; }
+.feature-title { font-size: 12px; font-weight: 700; color: #0f172a; }
 .feature-tag { font-size: 8.5px; color: #64748b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
-.feature-text { font-size: 10.5px; color: #334155; line-height: 1.45; margin: 0; }
+.feature-text { font-size: 10.8px; color: #334155; line-height: 1.46; margin: 0; }
 
 /* Operational Callout (Clean Editorial Box) */
 .callout-block {
-  background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 4px; padding: 9px 12px; flex-shrink: 0;
+  background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 4px; padding: 10.5px 13px; flex-shrink: 0;
 }
-.callout-title { font-size: 9.5px; font-weight: 700; color: #0f172a; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
-.callout-text { font-size: 10.5px; color: #475569; line-height: 1.4; margin: 0; }
+.callout-title { font-size: 10px; font-weight: 700; color: #0f172a; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
+.callout-text { font-size: 10.8px; color: #475569; line-height: 1.44; margin: 0; }
 
 /* VIEW 2: TECHNICAL SPECIFICATIONS & ECONOMIC ANALYSIS */
 .view2-layout {
-  display: flex; flex-direction: column; gap: 12px; flex: 1; overflow: hidden; justify-content: space-between;
+  display: flex; flex-direction: column; gap: 14px; flex: 1; overflow: hidden; justify-content: flex-start;
 }
 .spec-table {
-  width: 100%; border-collapse: collapse; font-size: 10.5px; border: 1px solid #cbd5e1;
+  width: 100%; border-collapse: collapse; font-size: 11px; border: 1px solid #cbd5e1;
   border-radius: 4px; overflow: hidden; flex-shrink: 0;
 }
 .spec-table th {
-  background: #0f172a; color: #ffffff; text-align: left; padding: 8px 14px; font-weight: 600;
-  letter-spacing: 0.3px; font-size: 10px; text-transform: uppercase;
+  background: #0f172a; color: #ffffff; text-align: left; padding: 9.5px 14px; font-weight: 600;
+  letter-spacing: 0.3px; font-size: 10.5px; text-transform: uppercase;
 }
 .spec-table td {
-  padding: 8px 14px; border-bottom: 1px solid #e2e8f0; color: #334155; line-height: 1.42; font-size: 10.5px;
+  padding: 9.5px 14px; border-bottom: 1px solid #e2e8f0; color: #334155; line-height: 1.44; font-size: 11px;
 }
 .spec-table tr:nth-child(even) td { background: #f8fafc; }
 .spec-table tr:last-child td { border-bottom: none; }
@@ -130,22 +126,22 @@ html, body {
 }
 .spec-cards-col { display: flex; flex-direction: column; gap: 10px; justify-content: flex-start; }
 .spec-card {
-  background: #ffffff; border: 1px solid #e2e8f0; border-radius: 4px; padding: 11px 14px;
+  background: #ffffff; border: 1px solid #e2e8f0; border-radius: 4px; padding: 12px 15px;
 }
-.spec-card-title { font-size: 11.5px; font-weight: 700; color: #0f172a; margin-bottom: 3px; }
-.spec-card-text { font-size: 10.5px; color: #334155; line-height: 1.45; margin: 0; }
+.spec-card-title { font-size: 12px; font-weight: 700; color: #0f172a; margin-bottom: 3px; }
+.spec-card-text { font-size: 11px; color: #334155; line-height: 1.46; margin: 0; }
 
 .spec-summary-col { display: flex; flex-direction: column; gap: 10px; justify-content: flex-start; }
 .impact-card {
-  background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 4px; padding: 11px 14px; flex-shrink: 0;
+  background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 4px; padding: 12px 15px; flex-shrink: 0;
 }
-.impact-title { font-size: 10.5px; font-weight: 700; color: #0f172a; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
-.impact-text { font-size: 10.5px; color: #334155; line-height: 1.48; margin: 0; }
+.impact-title { font-size: 11px; font-weight: 700; color: #0f172a; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+.impact-text { font-size: 11px; color: #334155; line-height: 1.48; margin: 0; }
 
 .badge-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 4px; }
 .badge-pill {
-  font-size: 9px; font-weight: 600; color: #334155; background: #e2e8f0;
-  padding: 3.5px 8px; border-radius: 3px; border: 1px solid #cbd5e1;
+  font-size: 9.5px; font-weight: 600; color: #334155; background: #e2e8f0;
+  padding: 4px 9px; border-radius: 3px; border: 1px solid #cbd5e1;
 }
 
 /* Cover Styling (Landscape - S-1 / Annual Report Style) */

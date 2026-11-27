@@ -1,16 +1,19 @@
 const { IMGS } = require('./assets');
 
-function renderStandardHeader(sectionBadge, chapterNum, logoImg) {
+function renderStandardHeader(sectionName, chapterNum, logoImg) {
+  let img = logoImg || IMGS.logo;
+  let title = sectionName || '';
+  title = title.replace(/Core Engine \d+\s*(Deep-Dive|Architecture)?/gi, '').trim();
+
   return `
     <div class="header">
       <div class="header-left">
-        <img src="${logoImg}" class="header-logo" alt="Strovr Logo" />
+        <img src="${img}" class="header-logo" alt="Strovr Logo" />
         <span class="header-sub">Enterprise Revenue Platform</span>
       </div>
       <div class="header-right">
+        ${title ? `<span class="header-section-title">${title}</span>` : ''}
         <img src="${IMGS.docuready_black}" class="header-docuready" alt="DocuReady" />
-        <span class="header-badge">${sectionBadge}</span>
-        <span class="header-chapter">Section ${chapterNum}</span>
       </div>
     </div>
   `;

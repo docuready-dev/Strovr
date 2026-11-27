@@ -6,7 +6,7 @@ function getPagesPart6(IMGS) {
   // PAGE 28: MODULE 05 - VIEW 1: GOOGLE CALENDAR HUB
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 05', '16', IMGS.logo)}
+    ${renderStandardHeader('Google Calendar Integration', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -41,7 +41,7 @@ function getPagesPart6(IMGS) {
   // PAGE 29: MODULE 05 - VIEW 2: CALENDAR SPECIFICATIONS & TOKEN VAULT
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 05 Architecture', '16', IMGS.logo)}
+    ${renderStandardHeader('Calendar Synchronization Security', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -75,7 +75,7 @@ function getPagesPart6(IMGS) {
   // PAGE 30: MODULE 06 - VIEW 1: AUTONOMOUS AUTOMATIONS
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 06', '17', IMGS.logo)}
+    ${renderStandardHeader('Workflow Automations', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -110,7 +110,7 @@ function getPagesPart6(IMGS) {
   // PAGE 31: MODULE 06 - VIEW 2: AUTOMATION ARCHITECTURE & EVENT ENGINE
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 06 Architecture', '17', IMGS.logo)}
+    ${renderStandardHeader('Automation Event Engine', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -144,7 +144,7 @@ function getPagesPart6(IMGS) {
   // PAGE 32: MODULE 07 - VIEW 1: ENTERPRISE INTEGRATIONS HUB
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 07', '18', IMGS.logo)}
+    ${renderStandardHeader('Platform Integrations', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -179,7 +179,7 @@ function getPagesPart6(IMGS) {
   // PAGE 33: MODULE 07 - VIEW 2: API GATEWAY & SECRETS VAULT
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 07 Architecture', '18', IMGS.logo)}
+    ${renderStandardHeader('REST API Gateway and Webhooks', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">

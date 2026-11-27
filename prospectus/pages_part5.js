@@ -6,7 +6,7 @@ function getPagesPart5(IMGS) {
   // PAGE 18: MODULE 04 - VIEW 1: EMAIL OUTREACH STUDIO
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 04', '11', IMGS.logo)}
+    ${renderStandardHeader('Email Outreach Studio', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -41,7 +41,7 @@ function getPagesPart5(IMGS) {
   // PAGE 19: MODULE 04 - VIEW 2: 10 CONVERSION LAYOUT BLUEPRINTS & HTML ENGINE
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 04 Architecture', '11', IMGS.logo)}
+    ${renderStandardHeader('Email Layout Architecture', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -75,7 +75,7 @@ function getPagesPart5(IMGS) {
   // PAGE 20: MODULE 04 - VIEW 1: 50/50 A/B SPLIT TESTING
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 04 Deep-Dive', '12', IMGS.logo)}
+    ${renderStandardHeader('50/50 A/B Split Testing', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -110,7 +110,7 @@ function getPagesPart5(IMGS) {
   // PAGE 21: MODULE 04 - VIEW 2: STATISTICAL CONFIDENCE & WINNING PROMOTION
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 04 Architecture', '12', IMGS.logo)}
+    ${renderStandardHeader('A/B Testing Statistical Models', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -144,7 +144,7 @@ function getPagesPart5(IMGS) {
   // PAGE 22: MODULE 04 - VIEW 1: 3-STEP CADENCE SEQUENCING
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 04 Deep-Dive', '13', IMGS.logo)}
+    ${renderStandardHeader('3-Step Cadence Sequences', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -179,7 +179,7 @@ function getPagesPart5(IMGS) {
   // PAGE 23: MODULE 04 - VIEW 2: CADENCE SPECIFICATIONS & TIMING DELAYS
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 04 Architecture', '13', IMGS.logo)}
+    ${renderStandardHeader('Cadence Timing and Threading', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -212,7 +212,7 @@ function getPagesPart5(IMGS) {
   // PAGE 24: MODULE 04 - VIEW 1: ENTERPRISE SMTP OUTBOX
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 04 Deep-Dive', '14', IMGS.logo)}
+    ${renderStandardHeader('Enterprise SMTP Gateway', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -247,7 +247,7 @@ function getPagesPart5(IMGS) {
   // PAGE 25: MODULE 04 - VIEW 2: SPF, DKIM, DMARC DELIVERABILITY ENGINE
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 04 Architecture', '14', IMGS.logo)}
+    ${renderStandardHeader('Deliverability and DNS Verification', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -281,7 +281,7 @@ function getPagesPart5(IMGS) {
   // PAGE 26: MODULE 04 - VIEW 1: CAN-SPAM COMPLIANCE & PHYSICAL ADDRESS INJECTION
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 04 Deep-Dive', '15', IMGS.logo)}
+    ${renderStandardHeader('CAN-SPAM Regulatory Compliance', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -316,7 +316,7 @@ function getPagesPart5(IMGS) {
   // PAGE 27: MODULE 04 - VIEW 2: RFC 8058 ONE-CLICK HEADERS & SUPPRESSION LEDGER
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 04 Architecture', '15', IMGS.logo)}
+    ${renderStandardHeader('RFC 8058 Header Standards', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">

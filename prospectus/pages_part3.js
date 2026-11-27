@@ -6,7 +6,7 @@ function getPagesPart3(IMGS) {
   // PAGE 10: MODULE 02 - VIEW 1: CENTRAL AUDIENCE LEDGER & STAGING HUB
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 02', '07', IMGS.logo)}
+    ${renderStandardHeader('Audience Directory', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
@@ -41,7 +41,7 @@ function getPagesPart3(IMGS) {
   // PAGE 11: MODULE 02 - VIEW 2: DATA SCHEMA, MULTI-TOKEN STACKING & GOVERNANCE
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 02 Architecture', '07', IMGS.logo)}
+    ${renderStandardHeader('Audience Specifications', '', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">

@@ -21,7 +21,7 @@ const baseDir = path.resolve(__dirname);
   // Cover (0), Briefing (1), Lead Finder V1 (5), Lead Finder V2 (6),
   // Kanban V1 (11), Kanban V2 (12), Outreach V1 (17), Outreach V2 (18),
   // Analytics V2 (34), Back Cover (35)
-  const checkPages = [0, 1, 5, 6, 11, 12, 17, 18, 34, 35];
+  const checkPages = [0, 1, 5, 6, 11, 12, 17, 18, 27, 29, 31, 33, 34, 35];
   for (const idx of checkPages) {
     if (pages[idx]) {
       const outPath = path.join(baseDir, `prospectus_preview_page_${idx + 1}.png`);
