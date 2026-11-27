@@ -268,7 +268,7 @@ async function capture() {
   const leadsDir = path.join(OUTPUT_DIR, '03-lead-finder');
   ensureDir(leadsDir);
 
-  await page.goto(`${BASE_URL}/leads`, { waitUntil: 'networkidle2' });
+  await page.goto(`${BASE_URL}/finder`, { waitUntil: 'networkidle2' });
   await sleep(2000);
   await page.screenshot({ path: path.join(leadsDir, '01-lead-finder-full.png'), fullPage: true });
 

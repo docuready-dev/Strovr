@@ -67,3 +67,7 @@ client/public/downloads/*.exe
 client/dist/downloads/
 
 
+
+prospectus.html
+prospectus_preview_page_*.png
+preview_page_*.png
