@@ -16,7 +16,7 @@ const baseDir = path.resolve(__dirname);
 const artifactDir = path.resolve('C:/Users/Ashley/.gemini/antigravity/brain/f5313834-4cb3-4de5-874c-1c68d79950d2');
 
 (async () => {
-  console.log('[1/4] Encoding visual assets and loading modules...');
+  console.log('[1/4] Encoding visual assets and loading landscape modules...');
   const allPages = [
     ...getPagesPart1(IMGS),
     ...getPagesPart2(IMGS),
@@ -27,7 +27,7 @@ const artifactDir = path.resolve('C:/Users/Ashley/.gemini/antigravity/brain/f531
     ...getPagesPart7(IMGS)
   ];
 
-  console.log(`[2/4] Assembled all ${allPages.length} comprehensive prospectus pages...`);
+  console.log(`[2/4] Assembled all ${allPages.length} landscape prospectus pages...`);
   if (allPages.length !== 32) {
     console.warn(`[Warning] Expected 32 pages, found ${allPages.length}`);
   }
@@ -36,7 +36,7 @@ const artifactDir = path.resolve('C:/Users/Ashley/.gemini/antigravity/brain/f531
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Strovr Enterprise Prospectus</title>
+  <title>Strovr Enterprise Architecture Prospectus (Landscape)</title>
   <style>
     ${CSS}
   </style>
@@ -50,7 +50,7 @@ const artifactDir = path.resolve('C:/Users/Ashley/.gemini/antigravity/brain/f531
   fs.writeFileSync(htmlPath, html, 'utf8');
   console.log(`[3/4] Successfully generated prospectus.html (${(fs.statSync(htmlPath).size / 1024).toFixed(1)} KB)`);
 
-  console.log('[4/4] Launching Puppeteer to compile pixel-perfect 32-page PDF...');
+  console.log('[4/4] Launching Puppeteer to compile pixel-perfect 32-page Landscape PDF...');
   const browser = await puppeteer.launch({
     executablePath: 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
     headless: true,
@@ -58,13 +58,14 @@ const artifactDir = path.resolve('C:/Users/Ashley/.gemini/antigravity/brain/f531
   });
 
   const page = await browser.newPage();
-  await page.setViewport({ width: 1200, height: 1697, deviceScaleFactor: 1 });
+  await page.setViewport({ width: 1440, height: 1018, deviceScaleFactor: 1 });
   await page.goto(`file:///${htmlPath.replace(/\\/g, '/')}`, { waitUntil: 'networkidle0' });
 
   const pdfPath = path.join(baseDir, 'Strovr_Enterprise_Prospectus.pdf');
   await page.pdf({
     path: pdfPath,
     format: 'A4',
+    landscape: true,
     printBackground: true,
     preferCSSPageSize: true,
     margin: { top: 0, right: 0, bottom: 0, left: 0 }

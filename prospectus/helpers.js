@@ -23,7 +23,7 @@ function renderStandardFooter(pageNum) {
   `;
 }
 
-function renderBrowserFrame(url, imgData, captionLeft, captionRight, height = '240px') {
+function renderBrowserFrame(url, imgData, captionLeft, captionRight, height = '270px') {
   return `
     <div class="browser-window">
       <div class="browser-bar">
@@ -33,7 +33,7 @@ function renderBrowserFrame(url, imgData, captionLeft, captionRight, height = '2
           <span class="dot green"></span>
         </div>
         <div class="browser-address">
-          <svg viewBox="0 0 24 24" width="8" height="8" stroke="currentColor" stroke-width="2.5" fill="none" style="margin-right: 3px; display: inline-block; vertical-align: middle;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          <svg viewBox="0 0 24 24" width="7" height="7" stroke="currentColor" stroke-width="2.5" fill="none" style="margin-right: 3px; display: inline-block; vertical-align: middle;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
           <span>https://strovr.space${url}</span>
         </div>
         <div class="browser-status">LIVE ENTERPRISE INSTANCE</div>
@@ -86,11 +86,39 @@ function renderMetricsRibbon(items) {
   return `<div class="metrics-ribbon">${boxes}</div>`;
 }
 
+function renderShowcaseSplit(url, imgData, captionLeft, captionRight, imgHeight, tableHeaders, tableRows, zoomCards, roiTitle, roiText) {
+  const browserFrame = renderBrowserFrame(url, imgData, captionLeft, captionRight, imgHeight || '270px');
+  const table = renderTable(tableHeaders, tableRows);
+  const cardsHtml = zoomCards.join('\n');
+  const roiHtml = roiTitle ? `
+    <div class="roi-box">
+      <div class="roi-box-title">${roiTitle}</div>
+      <p class="roi-box-text">${roiText}</p>
+    </div>
+  ` : '';
+
+  return `
+    <div class="showcase-split">
+      <div class="split-left">
+        ${browserFrame}
+        ${table}
+      </div>
+      <div class="split-right">
+        <div class="zoom-stack">
+          ${cardsHtml}
+        </div>
+        ${roiHtml}
+      </div>
+    </div>
+  `;
+}
+
 module.exports = {
   renderStandardHeader,
   renderStandardFooter,
   renderBrowserFrame,
   renderZoomCard,
   renderTable,
-  renderMetricsRibbon
+  renderMetricsRibbon,
+  renderShowcaseSplit
 };
