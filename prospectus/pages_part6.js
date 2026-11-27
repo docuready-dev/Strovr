@@ -1,4 +1,4 @@
-const { renderStandardHeader, renderStandardFooter, renderZoomCard, renderView1, renderView2, renderTechCard } = require('./helpers');
+const { renderStandardHeader, renderStandardFooter, renderFeatureItem, renderView1, renderView2, renderSpecCard } = require('./helpers');
 
 function getPagesPart6(IMGS) {
   let pages = [];
@@ -10,28 +10,28 @@ function getPagesPart6(IMGS) {
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
-          <span class="section-tag">Calendar Hub — View 1: Scheduling Interface &amp; Sync</span>
+          <span class="section-tag">Calendar Integration: Scheduling Interface</span>
           <h2 class="page-title">Bidirectional Google Calendar Scheduling Hub</h2>
-          <p class="page-desc">Seamless appointment booking synchronized directly with Google Calendar and your CRM deal pipeline.</p>
+          <p class="page-desc">Appointment scheduling synchronized directly with Google Calendar and your CRM sales pipeline.</p>
         </div>
       </div>
 
       ${renderView1(
         '/crm',
         IMGS.appointments_full,
-        'FIGURE 28.1: INTEGRATED APPOINTMENTS CALENDAR HUB &amp; SCHEDULER WIDGET',
-        'CALENDAR SYNC INTERFACE',
+        'FIGURE 28.1: APPOINTMENTS CALENDAR HUB AND SCHEDULER WIDGET',
+        'CALENDAR SCHEDULING VIEW',
         [
           { val: 'OAuth2', lbl: 'Two-Way Live Sync', highlight: true },
           { val: '0 Conflicts', lbl: 'Double-Booking Shield', highlight: false }
         ],
         [
-          renderZoomCard(1, 'OAuth2 Calendar Integration', 'Two-Way Sync', 'Connect Google Calendar in one click with secure OAuth2 tokens. Strovr reads your real-time busy blocks to prevent double-booking while pushing booked demos back to Google instantly.', 'blue'),
-          renderZoomCard(2, 'Shareable Booking Links', 'Timezone Aware', 'Generate clean booking links (e.g. strovr.space/book/ashley) that detect the prospect\'s local timezone, display open slots, and collect qualifying intake responses.', 'emerald'),
-          renderZoomCard(3, 'Native CRM Deal Association', 'Pipeline Progression', 'When a prospect books, their CRM deal card automatically advances to "Demo Scheduled" and the meeting event attaches to their Flowlu activity timeline.', 'purple')
+          renderFeatureItem(1, 'Google Calendar Integration', 'Two-Way Sync', 'Connect Google Calendar using OAuth2. Strovr checks real-time availability to avoid scheduling conflicts while pushing booked meetings back to Google immediately.'),
+          renderFeatureItem(2, 'Dedicated Booking Links', 'Timezone Aware', 'Create custom booking links that automatically detect the prospect\'s timezone, display available open windows, and collect required intake details.'),
+          renderFeatureItem(3, 'Direct CRM Deal Association', 'Pipeline Progression', 'When a meeting is confirmed, the associated CRM opportunity moves automatically to "Demo Scheduled" and the event attaches to the account activity log.')
         ],
-        'FRICTIONLESS MEETING CONVERSION',
-        'Removes the back-and-forth email hassle of scheduling enterprise demos. Prospects pick a confirmed open slot directly from your emails, instantly booking the meeting and advancing the deal in your pipeline.'
+        'SCHEDULING WORKFLOW VALUE',
+        'Eliminates back-and-forth email exchanges when booking discovery calls. Prospects select an available slot directly, confirming the meeting and advancing the deal stage without manual administrative steps.'
       )}
     </div>
     ${renderStandardFooter(28, 36)}
@@ -45,27 +45,27 @@ function getPagesPart6(IMGS) {
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
-          <span class="section-tag">Calendar Hub — View 2: Specifications &amp; Token Security</span>
-          <h2 class="page-title">OAuth2 Token Security, Timezone Telemetry &amp; Calendar Architecture</h2>
+          <span class="section-tag">Calendar Integration: Technical Standards and Security</span>
+          <h2 class="page-title">OAuth2 Token Security, Timezone Telemetry and Calendar Architecture</h2>
           <p class="page-desc">Technical synchronization standards, buffer padding algorithms, and automated pipeline advancement rules.</p>
         </div>
       </div>
 
       ${renderView2(
-        ['Calendar Component', 'Integration Standard', 'Sync Direction', 'Commercial Enterprise Value'],
+        ['Calendar Component', 'Integration Standard', 'Sync Direction', 'Commercial Value'],
         [
-          ['Google Calendar OAuth2', 'REST API v3 with refresh token storage', 'Bidirectional real-time sync', 'Zero double-booking conflicts across work calendars'],
-          ['Public Scheduler Widget', 'Embeddable responsive iframe or modal', 'Client to server booking payload', 'Frictionless meeting conversion directly from email CTAs'],
-          ['Automated Buffer Padding', 'Configurable pre/post meeting buffers', 'Local booking logic enforcement', 'Gives reps 15 minutes between calls to record CRM notes'],
-          ['Automated Deal Advancement', 'Webhook trigger to leadStore pipeline', 'Instantaneous CRM stage progression', 'Zero manual data entry after completing demo calls']
+          ['Google Calendar OAuth2', 'REST API v3 with refresh token storage', 'Bidirectional real-time sync', 'Eliminates scheduling conflicts across work calendars'],
+          ['Public Scheduler Widget', 'Embeddable responsive iframe or modal', 'Client to server booking payload', 'Frictionless meeting conversion from email calls-to-action'],
+          ['Configurable Buffer Padding', 'Configurable pre and post meeting buffers', 'Local booking logic enforcement', 'Provides reps 15 minutes between calls to record notes'],
+          ['Automated Deal Advancement', 'Webhook trigger to CRM pipeline', 'Immediate CRM stage progression', 'Removes manual data entry after completing demos']
         ],
         [
-          renderTechCard('RFC 5545 iCalendar Payload Compliance', 'Generates standard iCalendar (.ics) event attachments sent with meeting confirmations, ensuring 100% calendar acceptance across Google, Outlook, and Apple Calendar.', '#2563eb'),
-          renderTechCard('Encrypted OAuth2 Refresh Token Vault', 'OAuth2 access and refresh tokens are encrypted client-side using AES-256 before storage in the local state vault, ensuring third parties cannot hijack calendar credentials.', '#059669')
+          renderSpecCard('RFC 5545 iCalendar File Standards', 'Generates standard iCalendar (.ics) event files with meeting invitations, ensuring seamless calendar acceptance across Google Calendar, Microsoft Outlook, and Apple Calendar.'),
+          renderSpecCard('Secure OAuth2 Refresh Token Vault', 'OAuth2 access and refresh tokens are encrypted on the client side using AES-256 before storage, keeping third-party credentials secure.')
         ],
-        'SCHEDULING VELOCITY ROI',
-        'Eliminating scheduling ping-pong increases cold outreach meeting conversion by 3.4x. Automated 24-hour and 1-hour email reminders reduce demo no-show rates from 28% down to under 8%.',
-        ['RFC 5545 iCalendar', 'AES-256 Token Vault', 'Google Calendar API v3', '65% Lower No-Shows']
+        'MEETING CONVERSION IMPACT',
+        'Direct booking links improve meeting scheduling rates compared to back-and-forth emails. Automated email reminders sent 24 hours and 1 hour prior significantly decrease demo no-show rates.',
+        ['RFC 5545 iCalendar', 'AES-256 Token Vault', 'Google Calendar API v3', 'Lower No-Show Rates']
       )}
     </div>
     ${renderStandardFooter(29, 36)}
@@ -79,28 +79,28 @@ function getPagesPart6(IMGS) {
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
-          <span class="section-tag">Event Automation — View 1: Workflow Studio</span>
+          <span class="section-tag">Workflow Automation: Builder and Triggers</span>
           <h2 class="page-title">Autonomous Workflow Orchestration Engine</h2>
-          <p class="page-desc">Visual event-driven automation builder connecting lead discovery, email cadences, and pipeline actions.</p>
+          <p class="page-desc">Event-driven automation builder connecting lead extraction, email sequences, and CRM pipeline actions.</p>
         </div>
       </div>
 
       ${renderView1(
         '/automations',
         IMGS.automations_full,
-        'FIGURE 30.1: VISUAL AUTOMATION WORKFLOW BUILDER WITH MULTI-STEP LOGIC BRANCHES',
-        'AUTOMATION WORKFLOW BUILDER',
+        'FIGURE 30.1: WORKFLOW AUTOMATION BUILDER WITH MULTI-STEP LOGIC BRANCHES',
+        'AUTOMATION BUILDER INTERFACE',
         [
           { val: '24/7', lbl: 'Autonomous Engine', highlight: true },
-          { val: '<60s', lbl: 'First Contact Response', highlight: false }
+          { val: '<60s', lbl: 'Initial Response Speed', highlight: false }
         ],
         [
-          renderZoomCard(1, 'Event-Driven Trigger Library', 'Automation Triggers', 'Trigger workflows on Lead Harvested, Email Opened, Link Clicked, Reply Received, Meeting Booked, or Deal Stage Changed without writing code.', 'blue'),
-          renderZoomCard(2, 'Multi-Branch Conditional Logic', 'Decision Filters', 'Filter execution paths based on deal value thresholds, geographic territory, industry category, or contact engagement score for personalized journeys.', 'emerald'),
-          renderZoomCard(3, 'Automated Stage Progression', 'Pipeline Velocity', 'Automatically advance deals in the Kanban pipeline when high-intent actions occur (e.g. advance to "Negotiation" when proposal is opened).', 'purple')
+          renderFeatureItem(1, 'Event-Driven Trigger Library', 'Automation Triggers', 'Trigger actions based on Lead Extracted, Email Opened, Link Clicked, Reply Received, Meeting Booked, or Pipeline Stage Changed without custom code.'),
+          renderFeatureItem(2, 'Conditional Branching Logic', 'Decision Filters', 'Direct execution paths based on deal size thresholds, geographic location, industry category, or engagement metrics for relevant follow-up.'),
+          renderFeatureItem(3, 'Automated Stage Progression', 'Pipeline Velocity', 'Advance opportunities in the Kanban pipeline when specific actions take place (for example, moving a deal to "Negotiation" when a proposal is accessed).')
         ],
-        'AUTONOMOUS REVENUE OPERATIONS',
-        'Turns manual sales tasks into automated background workflows. Reps focus entirely on closing high-value conversations while Strovr autonomously nurtures new leads, re-engages stale contacts, and updates stages.'
+        'AUTOMATED SALES WORKFLOWS',
+        'Automates routine administrative tasks. Sales reps focus on conversations with interested prospects while the system manages initial nurture steps, follow-up scheduling, and stage updates in the background.'
       )}
     </div>
     ${renderStandardFooter(30, 36)}
@@ -114,27 +114,27 @@ function getPagesPart6(IMGS) {
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
-          <span class="section-tag">Event Automation — View 2: Architecture &amp; Blueprints</span>
-          <h2 class="page-title">Event Dispatch Architecture, Webhook Fallbacks &amp; State Machine</h2>
-          <p class="page-desc">Technical blueprints for trigger conditions, state transition guarantees, and exponential backoff event streaming.</p>
+          <span class="section-tag">Workflow Automation: Architecture and Event Blueprints</span>
+          <h2 class="page-title">Event Dispatch Architecture, Webhook Fallbacks and State Engine</h2>
+          <p class="page-desc">Technical parameters for event triggers, state management guarantees, and retry-enabled webhook notifications.</p>
         </div>
       </div>
 
       ${renderView2(
-        ['Automation Blueprint', 'Event Trigger Condition', 'Automated Action Executed', 'Strategic Business Impact'],
+        ['Automation Blueprint', 'Event Trigger Condition', 'Automated Action Executed', 'Operational Impact'],
         [
-          ['Instant Lead Nurture', 'New lead harvested with verified email', 'Auto-enroll in 3-step Outreach sequence', 'First contact within 60 seconds of discovery'],
-          ['Hot Prospect Escalation', 'Prospect clicks proposal link > 2 times', 'Move deal to "Negotiation" + Slack alert', 'Alerts rep at peak prospect consideration'],
-          ['Meeting Auto-Progress', 'Prospect selects slot in Scheduler', 'Advance stage to "Demo Scheduled"', 'Zero manual admin overhead for sales reps'],
-          ['Stale Lead Re-Engagement', 'No activity detected for 30 days', 'Move deal to "Nurture" + check-in email', 'Revives dormant pipeline opportunities']
+          ['Immediate Lead Nurture', 'New lead staged with verified email', 'Auto-enroll in 3-step outreach cadence', 'First contact sent shortly after lead discovery'],
+          ['High-Intent Notification', 'Prospect opens proposal link 2+ times', 'Advance stage to "Negotiation" and alert rep', 'Alerts rep during active evaluation window'],
+          ['Meeting Auto-Progress', 'Prospect selects open calendar slot', 'Advance stage to "Demo Scheduled"', 'Eliminates manual pipeline update steps'],
+          ['Inactive Lead Check-in', 'No touchpoints recorded for 30 days', 'Move deal to "Nurture" and send check-in', 'Re-engages dormant pipeline opportunities']
         ],
         [
-          renderTechCard('Sub-100ms In-Memory Event Dispatcher', 'Strovr uses an internal pub/sub event bus that processes action triggers in sub-100ms. Actions fire atomically without waiting for background batch cron jobs.', '#2563eb'),
-          renderTechCard('Resilient Exponential Backoff Webhooks', 'External webhook notifications feature automatic exponential backoff retry schedules (up to 5 attempts) on HTTP 5xx failures, ensuring critical alerts never get dropped.', '#059669')
+          renderSpecCard('In-Memory Event Bus Architecture', 'Strovr uses an internal pub/sub event bus that routes action triggers quickly. System events execute promptly without waiting on slow external batch schedules.'),
+          renderSpecCard('Exponential Backoff Webhook Delivery', 'External webhook notifications include automated retry schedules (up to 5 attempts) on remote server errors, ensuring critical pipeline events are received reliably.')
         ],
-        'HEADCOUNT LEVERAGE ROI',
-        'Autonomous event triggers allow a lean 2-person sales team to maintain the outreach volume and follow-up discipline of an 8-person outbound department, generating 4x higher revenue per sales representative.',
-        ['Sub-100ms Bus', 'HMAC Webhooks', 'Exponential Backoff', 'Zero Dropped Events']
+        'SALES CAPACITY MULTIPLIER',
+        'Automated workflows allow smaller sales teams to maintain consistent outreach volume and timely follow-ups across hundreds of prospective accounts without requiring additional administrative staff.',
+        ['Low-Latency Bus', 'HMAC Webhooks', 'Exponential Backoff', 'Reliable Event Delivery']
       )}
     </div>
     ${renderStandardFooter(31, 36)}
@@ -148,28 +148,28 @@ function getPagesPart6(IMGS) {
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
-          <span class="section-tag">Enterprise Ecosystem — View 1: Connectors &amp; Hub</span>
-          <h2 class="page-title">Enterprise Integrations Hub &amp; Webhook Fabric</h2>
-          <p class="page-desc">Connect Strovr with your corporate tech stack: external CRMs, messaging platforms, cloud storage, and BI tools.</p>
+          <span class="section-tag">Enterprise Ecosystem: Integrations and Connectors</span>
+          <h2 class="page-title">Enterprise Integrations Hub and Webhook Fabric</h2>
+          <p class="page-desc">Connect Strovr with existing corporate software: CRM platforms, team communication channels, cloud storage, and reporting tools.</p>
         </div>
       </div>
 
       ${renderView1(
         '/integrations',
         IMGS.integrations_full,
-        'FIGURE 32.1: ENTERPRISE INTEGRATIONS HUB — CRM CONNECTORS, WEBHOOKS &amp; CLOUD STORAGE',
-        'ENTERPRISE INTEGRATION HUB',
+        'FIGURE 32.1: ENTERPRISE INTEGRATIONS HUB: CRM CONNECTORS AND WEBHOOKS',
+        'INTEGRATIONS HUB INTERFACE',
         [
           { val: 'REST API', lbl: 'Open Interoperability', highlight: true },
           { val: '100%', lbl: 'Bi-Directional Sync', highlight: false }
         ],
         [
-          renderZoomCard(1, 'Native External CRM Sync', 'Two-Way Bridge', 'Sync leads and opportunities directly with Salesforce, HubSpot, or Pipedrive via secure OAuth2 or API keys, ensuring executive reporting stays up to date.', 'blue'),
-          renderZoomCard(2, 'Real-Time Outbound Webhooks', 'Event Streaming', 'POST event payloads with HMAC-SHA256 signature verification for every lead harvest, email dispatch, and deal win for enterprise auditability.', 'emerald'),
-          renderZoomCard(3, 'Team Messaging Alerts', 'Slack &amp; MS Teams', 'Instant channel notifications when high-priority deals enter negotiation, large contracts close, or critical system events occur.', 'purple')
+          renderFeatureItem(1, 'External CRM Synchronization', 'Two-Way Sync', 'Synchronize qualified leads and opportunities with Salesforce, HubSpot, or Pipedrive via secure OAuth2 or API connections, keeping central systems aligned.'),
+          renderFeatureItem(2, 'Outbound Webhook Streaming', 'Event Delivery', 'Stream JSON event payloads with HMAC-SHA256 signature verification for lead harvests, email dispatches, and closed opportunities.'),
+          renderFeatureItem(3, 'Team Messaging Notifications', 'Slack and Teams', 'Receive immediate channel alerts when key opportunities advance, deals are won, or critical system events require attention.')
         ],
-        'SEAMLESS STACK HARMONY',
-        'Strovr acts as the autonomous front-of-funnel engine that feeds verified leads and deals into your existing enterprise Salesforce or HubSpot deployment with zero disruption to corporate reporting infrastructure.'
+        'COMPATIBILITY WITH EXISTING STACKS',
+        'Strovr operates as an effective front-of-funnel discovery and engagement engine, feeding verified leads and active opportunities into existing corporate Salesforce or HubSpot deployments smoothly.'
       )}
     </div>
     ${renderStandardFooter(32, 36)}
@@ -183,27 +183,27 @@ function getPagesPart6(IMGS) {
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
-          <span class="section-tag">Enterprise Ecosystem — View 2: API Gateway &amp; Secrets</span>
-          <h2 class="page-title">REST API Gateway, Encrypted Secrets Vault &amp; Webhook Security</h2>
-          <p class="page-desc">Cryptographic HMAC-SHA256 payload signing, TLS 1.3 encryption, and enterprise OAuth2 token exchange architecture.</p>
+          <span class="section-tag">Enterprise Ecosystem: API Architecture and Security</span>
+          <h2 class="page-title">REST API Gateway, Encrypted Secrets Vault and Webhook Security</h2>
+          <p class="page-desc">Technical standards for HMAC-SHA256 payload signing, TLS 1.3 encryption, and enterprise OAuth2 credential management.</p>
         </div>
       </div>
 
       ${renderView2(
-        ['Platform / Service', 'Integration Type', 'Sync Protocol & Direction', 'Enterprise Security Standard'],
+        ['Platform or Service', 'Integration Type', 'Sync Protocol and Direction', 'Security Standard'],
         [
-          ['Salesforce / HubSpot CRM', 'Native 2-Way Sync', 'REST API v2 via OAuth2 (Bidirectional)', 'SOC 2 Type II compliant token exchange'],
-          ['Google Workspace / M365', 'Direct Mail Relay & Calendar', 'OAuth2 + SMTP STARTTLS (Encrypted)', 'Zero third-party password exposure'],
-          ['Slack / Microsoft Teams', 'Webhook Notifications', 'HMAC-signed JSON webhook (Outbound)', 'Filtered channels by deal value threshold'],
-          ['Custom Enterprise Endpoints', 'Configurable Webhooks', 'POST JSON with custom authorization headers', 'Automatic exponential backoff on 5xx errors']
+          ['Salesforce / HubSpot CRM', 'Two-Way Sync', 'REST API v2 via OAuth2 (Bidirectional)', 'SOC 2 Type II compliant token exchange'],
+          ['Google Workspace / M365', 'Direct Mail Relay and Calendar', 'OAuth2 and SMTP STARTTLS (Encrypted)', 'Direct token-based authentication'],
+          ['Slack / Microsoft Teams', 'Webhook Notifications', 'HMAC-signed JSON webhook (Outbound)', 'Filtered alerts by deal value thresholds'],
+          ['Custom Webhook Endpoints', 'Configurable Webhooks', 'POST JSON with authorization headers', 'Automated exponential backoff retries']
         ],
         [
-          renderTechCard('Client-Side Encrypted Secrets Storage', 'All external API tokens, Webhook secrets, and OAuth2 credentials are encrypted using AES-256 before local persistence, preventing credential harvesting by malicious extensions.', '#2563eb'),
-          renderTechCard('HMAC-SHA256 Outbound Payload Signing', 'Every outbound webhook includes an X-Strovr-Signature header generated using HMAC-SHA256, allowing receiving enterprise firewalls to cryptographically verify payload authenticity.', '#059669')
+          renderSpecCard('Encrypted Local Credential Storage', 'External API tokens, webhook signing keys, and OAuth2 tokens are encrypted using AES-256 before storage, preventing cleartext credential exposure on local storage.'),
+          renderSpecCard('HMAC-SHA256 Payload Signing', 'Every outbound webhook notification includes an X-Strovr-Signature header computed using HMAC-SHA256, allowing receiving endpoints to verify message integrity cryptographically.')
         ],
-        'ENTERPRISE ECOSYSTEM ROI',
-        'Integrates cleanly into existing corporate infrastructure. Eliminates expensive middleware like Zapier ($250+/month) while delivering sub-second data synchronization to central enterprise data lakes.',
-        ['SOC-2 Ready', 'AES-256 State Vault', 'HMAC-SHA256 Signatures', 'TLS 1.3 STARTTLS']
+        'INFRASTRUCTURE COMPATIBILITY',
+        'Integrates cleanly into existing company infrastructure, feeding verified data directly to internal tools without requiring complex third-party connector subscriptions.',
+        ['SOC-2 Ready', 'AES-256 Vault', 'HMAC-SHA256 Signatures', 'TLS 1.3 STARTTLS']
       )}
     </div>
     ${renderStandardFooter(33, 36)}
