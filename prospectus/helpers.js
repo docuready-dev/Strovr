@@ -16,7 +16,7 @@ function renderStandardHeader(sectionBadge, chapterNum, logoImg) {
   `;
 }
 
-function renderStandardFooter(pageNum) {
+function renderStandardFooter(pageNum, totalPages = 36) {
   return `
     <div class="footer">
       <div class="footer-left">
@@ -24,12 +24,12 @@ function renderStandardFooter(pageNum) {
         <span>CONFIDENTIAL &amp; PROPRIETARY — DOCUREADY ENTERPRISE 2026</span>
       </div>
       <div class="footer-tag">strovr.space | B2B Acquisition Infrastructure</div>
-      <div class="footer-page">Page ${pageNum} of 32</div>
+      <div class="footer-page">Page ${pageNum} of ${totalPages}</div>
     </div>
   `;
 }
 
-function renderBrowserFrame(url, imgData, captionLeft, captionRight, height = '270px') {
+function renderBrowserFrame(url, imgData, captionLeft, captionRight, height = '385px') {
   return `
     <div class="browser-window">
       <div class="browser-bar">
@@ -39,7 +39,7 @@ function renderBrowserFrame(url, imgData, captionLeft, captionRight, height = '2
           <span class="dot green"></span>
         </div>
         <div class="browser-address">
-          <svg viewBox="0 0 24 24" width="7" height="7" stroke="currentColor" stroke-width="2.5" fill="none" style="margin-right: 3px; display: inline-block; vertical-align: middle;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          <svg viewBox="0 0 24 24" width="8" height="8" stroke="currentColor" stroke-width="2.5" fill="none" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
           <span>https://strovr.space${url}</span>
         </div>
         <div class="browser-status">LIVE ENTERPRISE INSTANCE</div>
@@ -68,20 +68,6 @@ function renderZoomCard(pinNum, label, spec, text, color = '') {
   `;
 }
 
-function renderTable(headers, rows) {
-  let ths = headers.map(h => `<th>${h}</th>`).join('');
-  let trs = rows.map(r => {
-    let tds = r.map(c => `<td>${c}</td>`).join('');
-    return `<tr>${tds}</tr>`;
-  }).join('');
-  return `
-    <table class="prospectus-table">
-      <thead><tr>${ths}</tr></thead>
-      <tbody>${trs}</tbody>
-    </table>
-  `;
-}
-
 function renderMetricsRibbon(items) {
   let boxes = items.map(it => `
     <div class="metric-box">
@@ -92,28 +78,80 @@ function renderMetricsRibbon(items) {
   return `<div class="metrics-ribbon">${boxes}</div>`;
 }
 
-function renderShowcaseSplit(url, imgData, captionLeft, captionRight, imgHeight, tableHeaders, tableRows, zoomCards, roiTitle, roiText) {
-  const browserFrame = renderBrowserFrame(url, imgData, captionLeft, captionRight, imgHeight || '270px');
-  const table = renderTable(tableHeaders, tableRows);
+function renderTechCard(title, text, color = '') {
+  return `
+    <div class="tech-card" ${color ? `style="border-left-color: ${color};"` : ''}>
+      <div class="tech-card-title">${title}</div>
+      <p class="tech-card-text">${text}</p>
+    </div>
+  `;
+}
+
+function renderView1(url, imgData, captionLeft, captionRight, metrics, zoomCards, workflowTitle, workflowText, height = '385px') {
+  const browserFrame = renderBrowserFrame(url, imgData, captionLeft, captionRight, height);
+  const metricsHtml = renderMetricsRibbon(metrics);
   const cardsHtml = zoomCards.join('\n');
-  const roiHtml = roiTitle ? `
-    <div class="roi-box">
-      <div class="roi-box-title">${roiTitle}</div>
-      <p class="roi-box-text">${roiText}</p>
+  const workflowHtml = workflowTitle ? `
+    <div class="workflow-box">
+      <div class="workflow-title">${workflowTitle}</div>
+      <p class="workflow-text">${workflowText}</p>
     </div>
   ` : '';
 
   return `
-    <div class="showcase-split">
-      <div class="split-left">
+    <div class="view1-layout">
+      <div class="view1-main">
         ${browserFrame}
-        ${table}
       </div>
-      <div class="split-right">
+      <div class="view1-sidebar">
+        ${metricsHtml}
         <div class="zoom-stack">
           ${cardsHtml}
         </div>
-        ${roiHtml}
+        ${workflowHtml}
+      </div>
+    </div>
+  `;
+}
+
+function renderView2(tableHeaders, tableRows, techCards, roiTitle, roiText, complianceBadges = []) {
+  let ths = tableHeaders.map(h => `<th>${h}</th>`).join('');
+  let trs = tableRows.map(r => {
+    let tds = r.map(c => `<td>${c}</td>`).join('');
+    return `<tr>${tds}</tr>`;
+  }).join('');
+  const tableHtml = `
+    <table class="view2-table">
+      <thead><tr>${ths}</tr></thead>
+      <tbody>${trs}</tbody>
+    </table>
+  `;
+
+  const techCardsHtml = techCards.join('\n');
+  const badgesHtml = complianceBadges.length > 0 ? `
+    <div class="compliance-badge-row">
+      ${complianceBadges.map(b => `<span class="compliance-pill">${b}</span>`).join('')}
+    </div>
+  ` : '';
+
+  const roiHtml = `
+    <div class="roi-box">
+      <div class="roi-box-title">${roiTitle}</div>
+      <p class="roi-box-text">${roiText}</p>
+    </div>
+  `;
+
+  return `
+    <div class="view2-layout">
+      ${tableHtml}
+      <div class="view2-bottom">
+        <div class="tech-card-stack">
+          ${techCardsHtml}
+        </div>
+        <div class="view2-side">
+          ${roiHtml}
+          ${badgesHtml}
+        </div>
       </div>
     </div>
   `;
@@ -124,7 +162,8 @@ module.exports = {
   renderStandardFooter,
   renderBrowserFrame,
   renderZoomCard,
-  renderTable,
   renderMetricsRibbon,
-  renderShowcaseSplit
+  renderTechCard,
+  renderView1,
+  renderView2
 };

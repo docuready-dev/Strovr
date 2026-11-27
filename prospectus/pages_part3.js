@@ -1,85 +1,75 @@
-const { renderStandardHeader, renderStandardFooter, renderZoomCard, renderShowcaseSplit } = require('./helpers');
+const { renderStandardHeader, renderStandardFooter, renderZoomCard, renderView1, renderView2, renderTechCard } = require('./helpers');
 
 function getPagesPart3(IMGS) {
   let pages = [];
 
-  // PAGE 10: EXECUTIVE DASHBOARD (LANDSCAPE)
+  // PAGE 10: MODULE 02 - VIEW 1: CENTRAL AUDIENCE LEDGER & STAGING HUB
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 02', '09', IMGS.logo)}
+    ${renderStandardHeader('Core Engine 02', '07', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
-          <span class="section-tag">Executive Cockpit</span>
-          <h2 class="page-title">Executive Command Dashboard &amp; Velocity Radar</h2>
-          <p class="page-desc">The centralized morning command cockpit for sales development representatives and revenue leaders.</p>
+          <span class="section-tag">Audience Intelligence — View 1: Interface &amp; Operations</span>
+          <h2 class="page-title">Central Audience Ledger &amp; Prospect Qualification Interface</h2>
+          <p class="page-desc">High-density unified audience directory with multi-channel contact flags, rating heuristics, and instant CRM staging.</p>
         </div>
       </div>
 
-      ${renderShowcaseSplit(
-        '/dashboard',
-        IMGS.dashboard_full,
-        'FIGURE 10.1: EXECUTIVE COMMAND DASHBOARD COCKPIT (DESKTOP BENTO VIEW)',
-        'LIVE REVENUE RADAR',
-        '270px',
-        ['Telemetry Metric', 'Calculation Algorithm', 'Refresh Interval', 'Strategic Revenue Impact'],
+      ${renderView1(
+        '/audience',
+        IMGS.crm_contacts,
+        'FIGURE 10.1: CENTRAL AUDIENCE DIRECTORY &amp; MULTI-CHANNEL QUALIFICATION LEDGER',
+        'AUDIENCE LEDGER INTERFACE',
         [
-          ['Verified Leads In Pool', 'Count of unique deduplicated records in Audience', 'Instantaneous on harvest', 'Total addressable pipeline volume'],
-          ['Active Cadence Sequences', 'Prospects currently enrolled in active email drips', 'Real-time WebSocket sync', 'Immediate top-of-funnel outbound momentum'],
-          ['Deals Won & Pipeline Value', 'Sum of (Deal Value × Stage Win Probability %)', 'Instantaneous on stage move', 'Predictable weighted quarterly revenue'],
-          ['Available Token Balance', 'Purchased Bonus Tokens − Consumed Harvests', 'Atomic transaction lock', 'Zero budget overruns or hidden SaaS bills']
+          { val: '10,000+', lbl: 'Contact Vault Capacity', highlight: false },
+          { val: '0%', lbl: 'Duplicate Overlaps', highlight: true }
         ],
         [
-          renderZoomCard(1, '4 Key Performance Pillars', 'Real-Time KPIs', 'Instant visual telemetry tracking total verified contacts harvested, weighted pipeline opportunity value ($/₹), sales velocity rate, and live token pool quota.', ''),
-          renderZoomCard(2, '6 Prebuilt Layout Blueprints', 'Custom Cockpits', 'Switch between Executive Command, Time &amp; Schedule Focus, Sales Velocity, Compact Bento Grid, Outbound SDR Cockpit, or Minimalist Focus with one click.', 'blue'),
-          renderZoomCard(3, 'Real-Time Quota Audit', 'Token Metering', 'Monitors daily lead harvesting consumption, email dispatch limits, and remaining credits with automated low-balance warning notifications.', 'emerald'),
-          renderZoomCard(4, 'System Health Indicators', 'Infrastructure Telemetry', 'Live status indicators for SMTP gateway connectivity, Google Calendar sync heartbeat, and active outbox queue count ensure seamless operations.', 'purple')
+          renderZoomCard(1, 'Triple-Key Deduplication', 'Collision Guard', 'Checks Normalized Phone (E.164), Domain FQDN, and Business Title before adding. Eliminates duplicate outreach and protects client and prospect relationships.', 'blue'),
+          renderZoomCard(2, 'Permanent Lead Stacking', 'Zero Data Loss Vault', 'Harvested leads stack permanently in the workspace; they are never wiped or reset at the end of a billing month, building an appreciating asset base.', 'emerald'),
+          renderZoomCard(3, 'Multi-Channel Contact Tracking', 'Channel Telemetry', 'Instantly tracks outreach status across channels: Email Contacted, Telephonic Contacted, and In-Person Follow-up flags ensure clear pipeline attribution.', 'purple')
         ],
-        'REVENUE COMMAND RADAR',
-        'Provides revenue executives and sales development managers with instantaneous morning visibility into quota consumption, in-flight follow-up cadences, and weighted pipeline value without generating complex custom BI reports.'
+        'AUDIENCE QUALIFICATION WORKFLOW',
+        'Sales reps can filter the entire audience by city, industry tag, review count, or contact status, staging targeted groups of 50–500 prospects into cold email sequences or CRM stages with a single click.'
       )}
     </div>
-    ${renderStandardFooter(10)}
+    ${renderStandardFooter(10, 36)}
   </div>
   `);
 
-  // PAGE 11: DASHBOARD WIDGETS & TIMERS (ZOOMED - LANDSCAPE)
+  // PAGE 11: MODULE 02 - VIEW 2: DATA SCHEMA, MULTI-TOKEN STACKING & GOVERNANCE
   pages.push(`
   <div class="page">
-    ${renderStandardHeader('Core Engine 02 Deep-Dive', '10', IMGS.logo)}
+    ${renderStandardHeader('Core Engine 02 Architecture', '07', IMGS.logo)}
     <div class="page-content">
       <div class="title-row">
         <div class="title-left">
-          <span class="section-tag">Focus Widgets</span>
-          <h2 class="page-title">Multi-Timezone World Clocks &amp; Outreach Sprints</h2>
-          <p class="page-desc">Time-zone intelligence and high-focus Pomodoro sprint blocks engineered for maximum outbound velocity.</p>
+          <span class="section-tag">Audience Intelligence — View 2: Specifications &amp; Data Governance</span>
+          <h2 class="page-title">Audience Data Schema, Permanent Stacking &amp; Data Governance</h2>
+          <p class="page-desc">Comprehensive data normalization schemas, collision rules, and compliance data governance models.</p>
         </div>
       </div>
 
-      ${renderShowcaseSplit(
-        '/dashboard',
-        IMGS.dashboard_metrics,
-        'FIGURE 11.1: WORLD CLOCK SYNCHRONIZER &amp; HIGH-FOCUS SPRINT CONTROLLER',
-        'SDR PRODUCTIVITY',
-        '270px',
-        ['Cockpit Productivity Tool', 'Operational Purpose', 'Configuration Options', 'Measurable Productivity Uplift'],
+      ${renderView2(
+        ['Raw Ingested Attribute', 'Normalized Enterprise Format', 'Indexing & Collision Rule', 'Enrichment Status'],
         [
-          ['Regional Dialing Radar', 'Prevents illegal out-of-hours cold calls', 'Custom start/end hours per region', '100% compliance with local telemarketing laws'],
-          ['Focus Sprint Timer', 'Enforces batch prospecting discipline', '15m, 25m, 45m sprint presets', '+42% higher outreach volume per SDR session'],
-          ['Agenda Quick-Look', 'Surfaces daily closing milestones', 'Filtered by assigned deal owner', 'Zero missed prospect callback commitments'],
-          ['Drip Queue Controller', 'Monitors in-flight automated dispatches', 'Emergency pause & flush buttons', 'Total command over live outbound campaigns']
+          ['Company / Business Name', 'Trimmed Title Case (e.g., "Apex Digital Systems")', 'Normalized string distance comparison', 'Verified Active Business'],
+          ['Phone Number', 'E.164 International Format (+91 98234 56789)', 'Unique composite key with country code', 'Direct Mobile / Corporate Desk'],
+          ['Corporate Email', 'RFC 5322 Lowercase (contact@apexdigital.in)', 'Domain MX validated & verified', 'Primary Outreach Inbox'],
+          ['Website / Domain', 'Normalized FQDN (https://apexdigital.in)', 'Canonical root domain extraction', 'Live Corporate Portal'],
+          ['Outreach Status Flags', 'Boolean Flags (Email / Telephonic)', 'State persisted across all CRM sheets', 'Active Campaign Telemetry']
         ],
         [
-          renderZoomCard(1, 'World Clocks & Dialing Windows', 'Global SDR Hub', 'Displays live time in key commercial centers (US Eastern, UK London, India IST, Singapore SGT). Automatically highlights green when territory is within calling hours.', 'blue'),
-          renderZoomCard(2, 'High-Focus Sprint Timer', 'Pomodoro Method', 'Configurable 25-minute and 50-minute prospecting sprints with visual countdown dials and audio cues, helping SDRs eliminate multi-tasking during cold calling blocks.', 'amber'),
-          renderZoomCard(3, 'Quick Follow-Up Calendar', 'Daily Agenda', 'Surface today\'s high-priority callbacks, demo meetings, and contract closing milestones directly within the dashboard without switching to a calendar tab.', 'emerald'),
-          renderZoomCard(4, 'Live Drip Action Queue', 'Queue Telemetry', 'Monitors pending scheduled emails waiting for their randomized jitter interval, allowing operators to pause or instantly accelerate outbound sends.', 'purple')
+          renderTechCard('IndexedDB High-Speed Indexing', 'Contacts are indexed locally using browser IndexedDB v3 with composite multi-column indexes. Search queries across 10,000+ business records return results in under 12 milliseconds without server roundtrips.', '#2563eb'),
+          renderTechCard('Permanent Token Asset Security', 'Every token spent converts directly into an owned, permanent database record. Unlike SaaS databases that revoke data access upon subscription cancellation, Strovr records remain your perpetual property.', '#059669')
         ],
-        'SDR TIME OPTIMIZATION',
-        'By aligning cold email and dialing windows with active target business hours across international territories, SDRs achieve 2.4x higher live connect rates and completely avoid embarrassing middle-of-the-night dispatches.'
+        'DATA RETENTION &amp; ASSET ACCRETION',
+        'Strovr turns outbound prospecting from an ephemeral monthly operational expense into an appreciating institutional data asset. An enterprise team harvesting 2,000 leads monthly builds a proprietary 24,000-contact verified database each year.',
+        ['Right to Erasure', 'Zero Third-Party Trackers', 'Permanent Asset Stacking', 'CAN-SPAM Compliant']
       )}
     </div>
-    ${renderStandardFooter(11)}
+    ${renderStandardFooter(11, 36)}
   </div>
   `);
 

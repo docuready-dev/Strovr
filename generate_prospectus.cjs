@@ -28,8 +28,8 @@ const artifactDir = path.resolve('C:/Users/Ashley/.gemini/antigravity/brain/f531
   ];
 
   console.log(`[2/4] Assembled all ${allPages.length} landscape prospectus pages...`);
-  if (allPages.length !== 32) {
-    console.warn(`[Warning] Expected 32 pages, found ${allPages.length}`);
+  if (allPages.length !== 36) {
+    console.warn(`[Warning] Expected 36 pages, found ${allPages.length}`);
   }
 
   const html = `<!DOCTYPE html>
